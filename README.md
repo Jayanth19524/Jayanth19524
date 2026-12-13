@@ -14,15 +14,15 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Jayanth19524/facechain-verify"><img src="./assets/p0.svg" width="100%" alt="facechain-verify: face verification pipeline using InsightFace, with on-chain attestations" /></a></td>
-    <td width="50%"><a href="https://github.com/Jayanth19524/ats-npm-1"><img src="./assets/p1.svg" width="100%" alt="ats-npm-1: resume parsing and candidate ranking" /></a></td>
+    <td width="50%"><a href="https://github.com/aryangupta1411/Team-Goblins-TigerGraph-Round-2-Challenge"><img src="./assets/p0.svg" width="100%" alt="fraud-investigation-agent: agentic fraud investigation on TigerGraph with GraphRAG and MCP tools, a team project" /></a></td>
+    <td width="50%"><a href="https://github.com/Jayanth19524/NammaBengaluruPulse"><img src="./assets/p1.svg" width="100%" alt="NammaBengaluruPulse: agents that watch roads, rainfall and terrain on Bengaluru routes" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Jayanth19524/Placements-portal"><img src="./assets/p2.svg" width="100%" alt="Placements-portal: placements portal built for Mahindra University" /></a></td>
-    <td width="50%"><a href="https://github.com/Jayanth19524/binary-tree-visualizer-"><img src="./assets/p3.svg" width="100%" alt="binary-tree-visualizer-: interactive binary tree visualizer" /></a></td>
+    <td width="50%"><a href="https://github.com/Jayanth19524/Festive-Returns-Desk"><img src="./assets/p2.svg" width="100%" alt="Festive-Returns-Desk: voice returns desk with deterministic risk rules" /></a></td>
+    <td width="50%"><a href="https://github.com/Jayanth19524/Lucent"><img src="./assets/p3.svg" width="100%" alt="Lucent: real-time game video enhancement for Apple Silicon" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Jayanth19524/distributed-systems-assignment4"><img src="./assets/p4.svg" width="100%" alt="distributed-systems-assignment4: Lamport and vector clocks over MPI and sockets" /></a></td>
+    <td width="50%"><a href="https://github.com/Jayanth19524/facechain-verify"><img src="./assets/p4.svg" width="100%" alt="facechain-verify: face verification pipeline using InsightFace, with on-chain attestations" /></a></td>
     <td width="50%"><a href="https://github.com/Jayanth19524?tab=repositories"><img src="./assets/p5.svg" width="100%" alt="All repositories on GitHub" /></a></td>
   </tr>
 </table>
