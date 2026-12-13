@@ -67,7 +67,7 @@ def render(days):
     legend += f'<text x="{legend_x + 34 + 5 * (CELL + GAP) + 4}" y="{height - 16}" font-family="{MONO}" font-size="11" fill="{DIM}">more</text>'
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">
 <style>.c{{animation:in .5s ease-out both}}@keyframes in{{from{{opacity:0}}to{{opacity:1}}}}</style>
-<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="{BG}" stroke="{LINE}"/>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="none" stroke="{LINE}"/>
 <text x="{LEFT}" y="40" font-family="{MONO}" font-size="12" fill="{DIM}" letter-spacing="3">COMMIT ACTIVITY  /  LAST 12 MONTHS</text>
 <text x="{width - LEFT}" y="40" text-anchor="end" font-family="{MONO}" font-size="12" fill="{ACC}">{total} contributions  ·  {active} active days</text>
 {''.join(rects)}

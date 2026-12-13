@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 592" width="900" height="592">
-<rect x=".5" y=".5" width="899" height="591" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x=".5" y=".5" width="899" height="591" rx="14" fill="none" stroke="#30363d"/>
 <text x="48" y="38" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96" letter-spacing="3">SKILLS  /  IN DEPTH</text>
 <text x="48" y="82" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Backend &amp; APIs</text>
 <text x="852" y="82" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">Epsilon · ZetaOpt · TakeMe2Space</text>
