@@ -14,7 +14,7 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/aryangupta1411/Team-Goblins-TigerGraph-Round-2-Challenge"><img src="./assets/p0.svg" width="100%" alt="fraud-investigation-agent: agentic fraud investigation on TigerGraph with GraphRAG and MCP tools, a team project" /></a></td>
+    <td width="50%"><a href="https://github.com/Jayanth19524/Tiger-graph-fraud-investigation-agent"><img src="./assets/p0.svg" width="100%" alt="fraud-investigation-agent: agentic fraud investigation on TigerGraph with GraphRAG and MCP tools, a team project" /></a></td>
     <td width="50%"><a href="https://github.com/Jayanth19524/NammaBengaluruPulse"><img src="./assets/p1.svg" width="100%" alt="NammaBengaluruPulse: agents that watch roads, rainfall and terrain on Bengaluru routes" /></a></td>
   </tr>
   <tr>
