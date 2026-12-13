@@ -1,33 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" width="900" height="532">
-<style>.ring{animation:ping 2.4s ease-out infinite;transform-origin:52px 92px}@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(3);opacity:0}}</style>
-<rect x=".5" y=".5" width="899" height="531" rx="14" fill="#0a0a0d" stroke="#1e1e26"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 592" width="900" height="592">
+<rect x=".5" y=".5" width="899" height="591" rx="14" fill="#0a0a0d" stroke="#1e1e26"/>
 <text x="48" y="38" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96" letter-spacing="3">SKILLS  /  IN DEPTH</text>
-<path d="M52,460 V368 V276 V184 V92" fill="none" stroke="#1e1e26" stroke-width="3"/>
-<path d="M52,460 V368 V276 V184 V92" fill="none" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
-<circle r="3.5" fill="#fcee0a"><animateMotion dur="5s" repeatCount="indefinite" path="M52,460 V368 V276 V184 V92"/></circle>
-<circle cx="52" cy="92" r="7" fill="#fcee0a" stroke="#fcee0a" stroke-width="2"/><circle cx="52" cy="92" r="7" fill="none" stroke="#fcee0a" class="ring"/>
-<text x="90" y="88" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Backend &amp; APIs</text>
-<text x="90" y="108" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Java · Spring Boot · Node.js · Python · Django · C++ · C#/.NET</text>
-<text x="90" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Aviation CAE services, distributed enterprise backends, telemetry parsers.</text>
-<text x="868" y="88" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">Epsilon · ZetaOpt · TakeMe2Space</text>
-<circle cx="52" cy="184" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
-<text x="90" y="180" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Cloud &amp; Infra</text>
-<text x="90" y="200" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Docker · Kubernetes · AWS · Azure · GCP · OCI</text>
-<text x="90" y="220" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Containerised services, automated deploys, OCI Certified Architect.</text>
-<text x="868" y="180" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">Epsilon · ZetaOpt</text>
-<circle cx="52" cy="276" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
-<text x="90" y="272" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">AI &amp; Systems</text>
-<text x="90" y="292" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">LLM agents · RAG · MCP · Computer vision · Distributed systems · Telemetry</text>
-<text x="90" y="312" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Production agent workflows, RAG pipelines, MCP servers, face verification.</text>
-<text x="868" y="272" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">JoyzAI · TakeMe2Space</text>
-<circle cx="52" cy="368" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
-<text x="90" y="364" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Data</text>
-<text x="90" y="384" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">PostgreSQL · MySQL · MongoDB</text>
-<text x="90" y="404" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Relational modeling and data processing pipelines.</text>
-<text x="868" y="364" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">TransGraph · ZetaOpt</text>
-<circle cx="52" cy="460" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
-<text x="90" y="456" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Frontend</text>
-<text x="90" y="476" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">TypeScript · React · Angular</text>
-<text x="90" y="496" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">React frontends for enterprise and AI products.</text>
-<text x="868" y="456" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">ZetaOpt · JoyzAI</text>
+<text x="48" y="82" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Backend &amp; APIs</text>
+<text x="852" y="82" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">Epsilon · ZetaOpt · TakeMe2Space</text>
+<line x1="48" y1="104" x2="852" y2="104" stroke="#1e1e26" stroke-width="3"/>
+<line x1="48" y1="104" x2="617" y2="104" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="60" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="55" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Java</text>
+<circle cx="128.8" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="123.80000000000001" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Spring Boot</text>
+<circle cx="248.0" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="243.0" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Node.js</text>
+<circle cx="338.4" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="333.4" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Python</text>
+<circle cx="421.59999999999997" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="416.59999999999997" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Django</text>
+<circle cx="504.79999999999995" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="499.79999999999995" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">C++</text>
+<circle cx="566.4" cy="104" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="561.4" y="128" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">C#/.NET</text>
+<text x="48" y="152" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Aviation CAE services, distributed enterprise backends, telemetry parsers.</text>
+<text x="48" y="186" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Cloud &amp; Infra</text>
+<text x="852" y="186" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">Epsilon · ZetaOpt</text>
+<line x1="48" y1="208" x2="852" y2="208" stroke="#1e1e26" stroke-width="3"/>
+<line x1="48" y1="208" x2="476" y2="208" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="60" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="55" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Docker</text>
+<circle cx="143.2" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="138.2" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Kubernetes</text>
+<circle cx="255.2" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="250.2" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">AWS</text>
+<circle cx="316.8" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="311.8" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Azure</text>
+<circle cx="392.8" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="387.8" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">GCP</text>
+<circle cx="454.40000000000003" cy="208" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="449.40000000000003" y="232" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">OCI</text>
+<text x="48" y="256" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Containerised services, automated deploys, OCI Certified Architect.</text>
+<text x="48" y="290" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">AI &amp; Systems</text>
+<text x="852" y="290" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">JoyzAI · TakeMe2Space</text>
+<line x1="48" y1="312" x2="852" y2="312" stroke="#1e1e26" stroke-width="3"/>
+<line x1="48" y1="312" x2="685" y2="312" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="60" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="55" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">LLM agents</text>
+<circle cx="172.0" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="167.0" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">RAG</text>
+<circle cx="233.6" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="228.6" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">MCP</text>
+<circle cx="295.2" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="290.2" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Computer vision</text>
+<circle cx="443.2" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="438.2" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Distributed systems</text>
+<circle cx="620.0" cy="312" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="615.0" y="336" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Telemetry</text>
+<text x="48" y="360" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Production agent workflows, RAG pipelines, MCP servers, face verification.</text>
+<text x="48" y="394" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Data</text>
+<text x="852" y="394" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">TransGraph · ZetaOpt</text>
+<line x1="48" y1="416" x2="852" y2="416" stroke="#1e1e26" stroke-width="3"/>
+<line x1="48" y1="416" x2="298" y2="416" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="60" cy="416" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="55" y="440" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">PostgreSQL</text>
+<circle cx="172.0" cy="416" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="167.0" y="440" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">MySQL</text>
+<circle cx="248.0" cy="416" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="243.0" y="440" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">MongoDB</text>
+<text x="48" y="464" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">Relational modeling and data processing pipelines.</text>
+<text x="48" y="498" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f4f4f5">Frontend</text>
+<text x="852" y="498" text-anchor="end" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b8b96">ZetaOpt · JoyzAI</text>
+<line x1="48" y1="520" x2="852" y2="520" stroke="#1e1e26" stroke-width="3"/>
+<line x1="48" y1="520" x2="298" y2="520" stroke="#fcee0a" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="60" cy="520" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="55" y="544" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">TypeScript</text>
+<circle cx="172.0" cy="520" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="167.0" y="544" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">React</text>
+<circle cx="248.0" cy="520" r="5" fill="#0a0a0d" stroke="#fcee0a" stroke-width="2"/>
+<text x="243.0" y="544" font-family="'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#fcee0a">Angular</text>
+<text x="48" y="568" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b8b96">React frontends for enterprise and AI products.</text>
 </svg>
