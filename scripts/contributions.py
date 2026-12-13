@@ -9,7 +9,7 @@ import sys
 import urllib.request
 
 USER = "Jayanth19524"
-BG, LINE, DIM, ACC = "#0a0a0d", "#1e1e26", "#8b8b96", "#fcee0a"
+BG, LINE, DIM, ACC = "#0d1117", "#30363d", "#8b8b96", "#fcee0a"
 MONO = "'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 LEVEL_OPACITY = {0: None, 1: 0.28, 2: 0.5, 3: 0.75, 4: 1.0}
 CELL, GAP, LEFT, TOP = 11, 3, 48, 78
